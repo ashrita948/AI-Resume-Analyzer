@@ -1,0 +1,34 @@
+skill,category
+Python,Programming
+Java,Programming
+C++,Programming
+C#,Programming
+JavaScript,Programming
+SQL,Database
+MySQL,Database
+PostgreSQL,Database
+MongoDB,Database
+Excel,Data Analysis
+Pandas,Data Analysis
+NumPy,Data Analysis
+Power BI,Data Analysis
+Matplotlib,Data Analysis
+Machine Learning,Machine Learning
+scikit-learn,Machine Learning
+TensorFlow,Machine Learning
+PyTorch,Machine Learning
+Deep Learning,AI
+LLM,AI
+RAG,AI
+NLP,AI
+Transformers,AI
+Hugging Face,AI
+OpenCV,Computer Vision
+CNN,Computer Vision
+YOLO,Computer Vision
+FastAPI,Tools
+Docker,Tools
+Git,Tools
+GitHub,Tools
+Streamlit,Tools
+API,Tools

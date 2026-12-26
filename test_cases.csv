@@ -1,0 +1,4 @@
+Test Resume,Expected Top Role,Actual Top Role,Status
+Resume A,Data Analyst,Data Analyst,Pass
+Resume B,Machine Learning Engineer,Machine Learning Engineer,Pass
+Resume C,NLP Engineer,NLP Engineer,Pass
